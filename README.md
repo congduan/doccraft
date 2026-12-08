@@ -143,7 +143,7 @@ The detailed list is in [KNOWN-SIMPLIFICATIONS](docs/KNOWN-SIMPLIFICATIONS.md).
 
 ## License and specifications
 
-Licensed under [Apache-2.0](LICENSE). The parser follows
+Licensed under [MIT](LICENSE). The parser follows
 [[MS-CFB]](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-cfb/)
 and [[MS-DOC]](https://learn.microsoft.com/en-us/openspecs/office_file_formats/ms-doc/);
 the writer targets [ECMA-376](https://ecma-international.org/publications-and-standards/standards/ecma-376/)

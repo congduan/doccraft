@@ -63,7 +63,7 @@ ctest --test-dir build --output-on-failure
 
 - Google C++ Style Guide, mechanically enforced by `.clang-format`, `.clang-tidy`
   and `CPPLINT.cfg`: 2-space indent, 80-column limit, `kConstantName`, `.h`/`.cc`,
-  Apache-2.0 file header, header guard `<PATH>_<FILE>_H_` relative to the repo root
+  MIT file header (`Copyright` + `SPDX-License-Identifier: MIT`), header guard `<PATH>_<FILE>_H_` relative to the repo root
   (`SRC_DOCX_WRITER_H_`), include order (related header, C system, C++ standard,
   `third_party/`, project). Includes are written relative to the repo root
   (`"docx/writer.h"`, `"third_party/miniz/miniz.h"`).
@@ -84,7 +84,7 @@ ctest --test-dir build --output-on-failure
 - All lengths are twips internally; conversion happens only in `src/docx/`.
 - Property structs use the tri-state "value + `*_set` flag" pattern
   (unset / explicitly off / on). Follow it for new sprms instead of magic sentinels.
-- New files carry the Apache-2.0 license header (some existing files lack it; treat
+- New files carry the MIT license header (some existing files lack it; treat
   that as legacy, add it for anything new).
 - `third_party/` holds vendored sources (miniz, pugixml). Do not modify or upgrade them
   unless the task explicitly asks. Note: DESIGN §2.1 says miniz/pugixml come via

@@ -396,5 +396,5 @@ $ git status --porcelain
 - `src/` 改动 4 个文件、5 行增 5 行删（命名/措辞/include），测试 1 行同步更新；
   格式解析与写出行为零变更（黄金门 40/40 manifest 相同）。
 - 新增文件：`docs/CI.md`、`scripts/check_readme_links.py`、
-  `scripts/perf_smoke.py`；C++ 无新增文件，故无需补 Apache-2.0 文件头。
+  `scripts/perf_smoke.py`；C++ 无新增文件，故无需补 MIT 文件头。
 - 未使用 `actionlint`（未安装），以 `yaml.safe_load` 代替，三个 workflow 均零错误。
